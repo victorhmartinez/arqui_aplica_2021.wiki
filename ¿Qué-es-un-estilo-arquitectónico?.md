@@ -28,7 +28,7 @@ Por ende, un estilo arquitectónico es una atracción de tipos de elementos y as
 * Arquitectura orientada a servicios (SOA)
 * Arquitecturas estratégicas.
 
-**La utilización de los estilos arquitectónicos **
+**La utilización de los estilos arquitectónicos.**
 
 * Sintetizar estructuras de soluciones
 * Un pequeño número de estilos abstractos encapsulan una enorme variedad de configuraciones concretas.
