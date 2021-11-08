@@ -1,5 +1,7 @@
 Un estilo orientado a servicios, conocida también como SOA por sus siglas en inglés, es un concepto de arquitectura de software que define la utilización de servicios (programas o rutinas que realizan una función específica) para dar soporte a los requisitos del negocio.
 
+![Modelos servicios](http://photos1.blogger.com/blogger/6879/2553/400/ModeladodeServicios.jpg)
+
 Lo que permite, la Arquitectura Orientada a Servicios, es la creación de sistemas de información ampliables, versátiles y flexibles que pueden ayudar a las organizaciones a impulsar el rendimiento y, al mismo tiempo, reducir costes de IT y mejorar la flexibilidad en los procesos del negocio. Además, brindan una forma bien definida de exposición e invocación de servicios (comúnmente pero no exclusivamente servicios web), lo cual facilita la interacción entre diferentes sistemas propios o de terceros.
 * Su flexibilidad, que permite la reutilización.
 * Su versatilidad, que hace posible que los servicios puedan ser consumidos por los clientes en aplicaciones o procesos de negocio distintos.
