@@ -1,5 +1,7 @@
 Los microservicios son tanto un estilo de arquitectura como un modo de programar software. Con los microservicios, las aplicaciones se dividen en sus elementos más pequeños e independientes entre sí. A diferencia del enfoque tradicional y monolítico de las aplicaciones, en el que todo se compila en una sola pieza, los microservicios son elementos independientes que funcionan en conjunto para llevar a cabo las mismas tareas.
 
+![Microservicios](https://miro.medium.com/max/3498/1*xu1Ge_Cew0DHdSU6ETcpLQ.png)
+
 Las arquitecturas de microservicios hacen que las aplicaciones sean más fáciles de escalar y más rápidas de desarrollar. Esto permite la innovación y acelera el tiempo de comercialización de las nuevas características.
 
 **Arquitectura monolítica en comparación con la arquitectura de microservicios**
