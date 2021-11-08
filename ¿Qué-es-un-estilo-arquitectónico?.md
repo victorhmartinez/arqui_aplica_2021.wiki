@@ -17,7 +17,7 @@ Elementos:
 Forma: las propiedades y relaciones entre los componentes y sus formas
 Razón: motivación para la elección
 Por ende, un estilo arquitectónico es una atracción de tipos de elementos y aspectos formales a partir de una arquitectura especifica.
-Estilos arquitectónicos:
+**Estilos arquitectónicos:**
 * Arquitectura centrada en datos (arquitectura de pizarra, Data warehouse)
 * Arquitectura de flujo de datos (Tuberías y filtros, procesó secuencial en lotes)
 * Arquitectura de llamada y retorno (Modelo, Vista Controlador).
@@ -25,7 +25,7 @@ Estilos arquitectónicos:
 * Arquitectura orientada a aspecto.
 * Arquitectura orientada a servicios (SOA)
 * Arquitecturas estratégicas.
-La utilización de los estilos arquitectónicos 
+**La utilización de los estilos arquitectónicos **
 * Sintetizar estructuras de soluciones
 * Un pequeño número de estilos abstractos encapsulan una enorme variedad de configuraciones concretas.
 * Definen los posibles patrones de las aplicaciones
