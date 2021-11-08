@@ -31,4 +31,5 @@ A la hora de evaluar la arquitectura construida hay que fijarse en:
 * Fiabilidad.
 * Disponibilidad.
 * Seguridad.
+
 Sin embargo, ninguna de estas cuestiones resulta tan crítica como la gobernabilidad, un aspecto que debe tomarse en consideración mucho antes que el propio diseño, de forma previa a la implementación.
