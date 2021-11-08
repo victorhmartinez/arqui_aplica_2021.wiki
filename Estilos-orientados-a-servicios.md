@@ -20,6 +20,7 @@ Los servicios creados o desarrollados deben seguir una serie de requerimientos p
 Las aplicaciones en los entornos de SOA carecen de sentido individual, ya que o bien es un conjunto de servicios, o bien es en sí mismo un servicio para otro sistema mayor.
 
 **Enfoques arquitectónicos de SOA**
+
 Se centran en dos aspectos:
 * Comunicación.
 * Integración de servicios.
