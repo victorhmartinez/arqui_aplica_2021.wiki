@@ -12,15 +12,20 @@ La arquitectura orientada a servicios es fuente de ventaja competitiva ya que, p
 * Reduce costes de mantenimiento.
 * Fomenta la innovación orientada al desarrollo de servicios.
 * Simplifica el diseño, optimizando la capacidad de organización.
+
 **Beneficios de la arquitectura.**
+
 Permite reaprovechar los desarrollos de servicios que se realizan en un momento determinado para la creación de otros servicios, y por tanto, permite disponer de mayores servicios en el menor tiempo posible.
 Los servicios creados o desarrollados deben seguir una serie de requerimientos para poder identificar como poder acceder a los mismos y poder disponer, así, de un catálogo comprensible y reutilizable.
 Las aplicaciones en los entornos de SOA carecen de sentido individual, ya que o bien es un conjunto de servicios, o bien es en sí mismo un servicio para otro sistema mayor.
+
 **Enfoques arquitectónicos de SOA**
 Se centran en dos aspectos:
 * Comunicación.
 * Integración de servicios.
+
 A la hora de evaluar la arquitectura construida hay que fijarse en:
+
 * Capacidad de modificación.
 * Rendimiento.
 * Fiabilidad.
