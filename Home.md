@@ -1,0 +1,1 @@
+Consulta de arquitectura de aplicaciones acerca de los estilos arquitectónicos.
