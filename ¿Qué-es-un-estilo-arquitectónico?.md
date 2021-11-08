@@ -1,7 +1,8 @@
 Un estilo arquitectónico es un conjunto de reglas de diseño que identifica las clases de componentes y conectores. Los componentes son los que realizan una función requerida por el sistema, los conectores que posibilitan la comunicación, la coordinación entre los componentes.
 
 Un estilo arquitectónico es una descripción del patrón de los datos y la interacción de control de componente, ligada a una descripción informal de los beneficios e inconvenientes del uso del estilo.
-![](https://lh3.googleusercontent.com/GuKuNvLx6tkFWzc3JvGT-kEDKJZvrtGy8uLXwo4BzCoXvMdP9r3ILYFlZsmOC79o0y3s=s164)
+
+
 
 Cada estilo describe una categoría del sistema incluye
  1. Conjunto de componentes (una base de datos o módulo de cómputo) que realizan una función requerida por el sistema.
