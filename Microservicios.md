@@ -14,25 +14,15 @@ Con una arquitectura de microservicios, una aplicación se crea con componentes 
 
 * **Agilidad**
 
-Los microservicios fomentan una organización de equipos pequeños e independientes que se apropian de los servicios. 
-
-* **Escalado flexible**
-
-Los microservicios permiten que cada servicio se escale de forma independiente para satisfacer la demanda de la característica de la aplicación que respalda. 
+* **Escalado flexible** 
 
 * **Implementación sencilla**
-
-Los microservicios permiten la integración y la entrega continuas, lo que facilita probar nuevas ideas y revertirlas si algo no funciona.
  
 * **Libertad tecnológica**
 
-Las arquitecturas de microservicios no siguen un enfoque de "diseño único". Los equipos tienen la libertad de elegir la mejor herramienta para resolver sus problemas específicos. 
 
 * **Código reutilizable**
 
-La división del software en módulos pequeños y bien definidos les permite a los equipos usar funciones para diferentes propósitos. Un servicio escrito para una determinada función se puede usar como un componente básico para otra característica. 
-
 * **Resistencia**
 
-Los microservicios, si hay un error en todo el servicio, las aplicaciones lo manejan degradando la funcionalidad sin bloquear toda la aplicación.
 
